@@ -1,4 +1,4 @@
-<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+﻿<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Report extends CI_Controller
 {
@@ -879,7 +879,7 @@ class Report extends CI_Controller
 			$filter_nokir2 = substr($var_filter_nokir2, 0, 10);
 
 			$awal = 1;
-			$akhir = 31;
+			$akhir = cal_days_in_month(CAL_GREGORIAN, (int)$var_bulan, (int)$var_tahun);
 			$enol = 0;
 			if ($var_bulan > 9) {
 				$var_tgl_awal = $var_tahun . "-" . $var_bulan . "-0" . $awal;
@@ -918,7 +918,7 @@ class Report extends CI_Controller
 		$filter_nokir2			= $this->uri->segment(6);
 
 		$awal = 1;
-		$akhir = 31;
+		$akhir = cal_days_in_month(CAL_GREGORIAN, (int)$var_bulan, (int)$var_tahun);
 		$enol = 0;
 		
 		if ($var_bulan > 9) {
@@ -992,7 +992,7 @@ class Report extends CI_Controller
 		}
 
 		$awal = 1;
-		$akhir = 31;
+		$akhir = cal_days_in_month(CAL_GREGORIAN, (int)$bln_aktif, (int)$thn_aktif);
 		$enol = 0;
 		if ($bln_aktif > 9) {
 			$var_tgl_awal = $thn_aktif . "-" . $bln_aktif . "-0" . $awal;
