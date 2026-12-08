@@ -79,7 +79,7 @@ class Multi_bum extends CI_Controller
         $html = $this->load->view("Multi_bum/multi_bum_print", $data, true);
 
         $pdfFilePath = "BUM_" . date('d-m-Y') . ".pdf";
-        $pdf = new mPDF("c", "A4", "", "", "5", "5", "8", "0", "0", "0", "L");
+        $pdf = new \Mpdf\Mpdf(array("mode" => "c", "format" => "A4-L", "margin_left" => 5, "margin_right" => 5, "margin_top" => 8, "margin_bottom" => 0, "margin_header" => 0, "margin_footer" => 0, "tempDir" => APPPATH . "cache/mpdf"));
         $pdf->AddPage('P');
         $pdf->WriteHTML($html);
         $pdf->Output($pdfFilePath, "I");
@@ -95,7 +95,7 @@ class Multi_bum extends CI_Controller
         $html = $this->load->view("Multi_bum/multi_bum_print", $data, true);
 
         $pdfFilePath = "BUM_" . date('d-m-Y') . ".pdf";
-        $pdf = new mPDF("c", "A4", "", "", "5", "5", "8", "0", "0", "0", "L");
+        $pdf = new \Mpdf\Mpdf(array("mode" => "c", "format" => "A4-L", "margin_left" => 5, "margin_right" => 5, "margin_top" => 8, "margin_bottom" => 0, "margin_header" => 0, "margin_footer" => 0, "tempDir" => APPPATH . "cache/mpdf"));
         $pdf->AddPage('P');
         $pdf->WriteHTML($html);
         $pdf->Output($pdfFilePath, "I");
@@ -113,7 +113,7 @@ class Multi_bum extends CI_Controller
         $html = $this->load->view("Multi_bum/print_jv", $data, true);
 
         $pdfFilePath = "JV_" . date('d-m-Y') . ".pdf";
-        $pdf = new mPDF("c", "A4", "", "", "5", "5", "8", "0", "0", "0", "L");
+        $pdf = new \Mpdf\Mpdf(array("mode" => "c", "format" => "A4-L", "margin_left" => 5, "margin_right" => 5, "margin_top" => 8, "margin_bottom" => 0, "margin_header" => 0, "margin_footer" => 0, "tempDir" => APPPATH . "cache/mpdf"));
         $pdf->AddPage('P');
         $pdf->WriteHTML($html);
         $pdf->Output($pdfFilePath, "I");
