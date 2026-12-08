@@ -26,3 +26,5 @@ user_guide_src/cilexer/pycilexer.egg-info/*
 /application/modules/meeting/views/masalah di ori.php
 /application/modules/reports/
 /application/modules/subsubject/
+
+vendor/
