@@ -23,11 +23,12 @@
 		border-width: thin;
 		border-color: #666666;
 		border-collapse: collapse;
+		width: 100%;
 	}
 
 	table.gridtable2 th {
 
-		padding: 10px;
+		padding: 4px;
 		border-style: solid;
 		background-color: #ffffff;
 		font-family: tahoma;
@@ -36,7 +37,7 @@
 
 	table.gridtable2 td {
 		border-width: 1px;
-		padding: 8px;
+		padding: 3px;
 		border-style: solid;
 		border-color: #666666;
 		background-color: #ffffff;
@@ -151,23 +152,23 @@
 	</tr>
 </table>
 
-<div id="kiri">
+<table width="100%" style="border-collapse:collapse;"><tr><td width="50%" valign="top" style="padding:0 3px 0 0;border:none;">
 
 	<table class="gridtable2">
 
 		<tbody>
 
 			<tr>
-				<td width="10%">
+				<td width="15%">
 					<center><b>Code</b></center>
 				</td>
-				<td width="15%">
+				<td width="55%">
 					<center><b>Description</b></center>
 				</td>
-				<td width="15%">
+				<td width="27%">
 					<center><b>Amount</b></center>
 				</td>
-				<td width="1%"></td>
+				<td width="3%"></td>
 			</tr>
 
 			<!-- HARTA LANCAR -->
@@ -401,24 +402,23 @@
 											</tr>
 		</tbody>
 	</table>
-</div>
-
-<div id="kanan">
+</td>
+<td width="50%" valign="top" style="padding:0 0 0 3px;border:none;">
 
 	<table class="gridtable2">
 
 		<tbody>
 			<tr>
-				<td width="10%">
+				<td width="15%">
 					<center><b>Code</b></center>
 				</td>
-				<td width="15%">
+				<td width="55%">
 					<center><b>Description</b></center>
 				</td>
-				<td width="15%">
+				<td width="27%">
 					<center><b>Amount</b></center>
 				</td>
-				<td width="1%"></td>
+				<td width="3%"></td>
 			</tr>
 
 			<!-- HUTANG -->
@@ -617,7 +617,7 @@
 									</tr>
 		</tbody>
 	</table>
-</div>
+</td></tr></table>
 <!-- <div>
 	<table width="100%">
 		<tr>

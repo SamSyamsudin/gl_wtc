@@ -1375,13 +1375,13 @@ class Report extends CI_Controller
 		$pdf			= $this->m_pdf->load();
 		//$mpdf = new mPDF('c', 'A4-L'); 
 		$pdf->AddPage(
-			'P', // L = Landscape, P = Potrait
+			'L', // L = Landscape, P = Potrait
 			'',
 			'',
 			'',
-			20, // margin_left
-			20, // margin right
-			20, // margin top
+			10, // margin_left
+			10, // margin right
+			10, // margin top
 			5, // margin bottom
 			5, // margin header
 			5
