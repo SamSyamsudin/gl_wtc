@@ -1375,7 +1375,7 @@ class Report extends CI_Controller
 		$pdf			= $this->m_pdf->load();
 		//$mpdf = new mPDF('c', 'A4-L'); 
 		$pdf->AddPage(
-			'L', // L = Landscape, P = Potrait
+			'P', // L = Landscape, P = Potrait
 			'',
 			'',
 			'',

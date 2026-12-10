@@ -152,7 +152,7 @@
 	</tr>
 </table>
 
-<table width="100%" style="border-collapse:collapse;"><tr><td width="50%" valign="top" style="padding:0 3px 0 0;border:none;">
+<br>
 
 	<table class="gridtable2">
 
@@ -402,8 +402,7 @@
 											</tr>
 		</tbody>
 	</table>
-</td>
-<td width="50%" valign="top" style="padding:0 0 0 3px;border:none;">
+<br>
 
 	<table class="gridtable2">
 
@@ -617,7 +616,6 @@
 									</tr>
 		</tbody>
 	</table>
-</td></tr></table>
 <!-- <div>
 	<table width="100%">
 		<tr>
